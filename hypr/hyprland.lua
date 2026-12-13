@@ -161,6 +161,8 @@ local mainMod = "SUPER"
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + C", hl.dsp.window.close())
 
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("~/.config/hypr.scripts/toggle-waybar.sh"))
+
 -- Graceful exit using UWSM session shutdown
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("uwsm stop"))
 

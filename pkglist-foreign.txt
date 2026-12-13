@@ -1,0 +1,6 @@
+lavat
+paru
+paru-debug
+python-pywal16
+python-validity
+ttf-vcr-osd-mono
